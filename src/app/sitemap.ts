@@ -7,7 +7,7 @@
 
 import { MetadataRoute } from 'next';
 import { siteConfig } from '@/config/site';
-import { locales, type Locale } from '@/lib/i18n/config';
+import { enabledLocales, type Locale } from '@/lib/i18n/config';
 import { getAllTools } from '@/config/tools';
 
 // Required for static export
@@ -83,7 +83,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const allEntries: MetadataRoute.Sitemap = [];
   
   // Generate entries for each locale
-  for (const locale of locales) {
+  for (const locale of enabledLocales) {
     const localeEntries = generateLocaleEntries(locale, lastModified);
     allEntries.push(...localeEntries);
   }
@@ -99,7 +99,7 @@ export function getSitemapUrlCount(): number {
   const tools = getAllTools();
   const staticPagesCount = STATIC_PAGES.length;
   const toolPagesCount = tools.length;
-  const localesCount = locales.length;
+  const localesCount = enabledLocales.length;
   
   return (staticPagesCount + toolPagesCount) * localesCount;
 }

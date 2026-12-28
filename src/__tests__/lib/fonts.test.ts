@@ -7,7 +7,7 @@ const state = vi.hoisted(() => ({
 }));
 
 vi.mock('next/font/google', () => ({
-  Inter: () => ({
+  IBM_Plex_Mono: () => ({
     variable: '--font-inter',
     className: 'inter',
     style: { fontFamily: 'Inter' },

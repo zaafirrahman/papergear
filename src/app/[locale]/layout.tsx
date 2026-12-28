@@ -2,13 +2,14 @@ import type { Viewport } from 'next';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
-import { localeConfig, type Locale, locales } from '@/lib/i18n/config';
+import { localeConfig, type Locale, locales, enabledLocales } from '@/lib/i18n/config';
 import { fontVariablesFor } from '@/lib/fonts';
 import { SkipLink } from '@/components/common/SkipLink';
 import '@/app/globals.css';
+import '@/app/terminal.css';
 
 export function generateStaticParams() {
-  return locales.map((locale) => ({ locale }));
+  return enabledLocales.map((locale) => ({ locale }));
 }
 
 /**
@@ -20,8 +21,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
-    { media: '(prefers-color-scheme: dark)', color: '#0f172a' },
+    { media: '(prefers-color-scheme: light)', color: '#0d0d0c' },
+    { media: '(prefers-color-scheme: dark)', color: '#0d0d0c' },
   ],
 };
 

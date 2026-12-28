@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
-import { locales, type Locale } from '@/lib/i18n/config';
+import { locales, enabledLocales, type Locale } from '@/lib/i18n/config';
 import { generatePrivacyMetadata } from '@/lib/seo';
 import PrivacyPageClient from './PrivacyPageClient';
 
 export function generateStaticParams() {
-  return locales.map((locale) => ({ locale }));
+  return enabledLocales.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({

@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { getToolById, getAllTools } from '@/config/tools';
 import { getToolContent } from '@/config/tool-content';
-import { locales, type Locale } from '@/lib/i18n/config';
+import { enabledLocales, type Locale } from '@/lib/i18n/config';
 import { ToolPage } from '@/components/tools/ToolPage';
 import { MergePDFTool } from '@/components/tools/merge';
 import { SplitPDFTool } from '@/components/tools/split';
@@ -150,7 +150,7 @@ interface ToolPageParams {
 export async function generateStaticParams() {
   const tools = getAllTools();
 
-  return locales.flatMap(locale =>
+  return enabledLocales.flatMap(locale =>
     tools.map(tool => ({
       locale,
       tool: tool.slug,

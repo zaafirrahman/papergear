@@ -8,6 +8,12 @@ export type Locale = (typeof locales)[number];
 
 export const defaultLocale: Locale = 'en';
 
+/**
+ * Locales that are actually built and offered to visitors. The other
+ * translations stay in the repo; add a code here to publish it again.
+ */
+export const enabledLocales: readonly Locale[] = ['en'];
+
 export const localeConfig: Record<Locale, {
   name: string;
   nativeName: string;

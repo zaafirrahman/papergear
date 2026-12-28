@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useRouter, usePathname } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { Shield, Lock, FileCheck, Github, Twitter, Mail, Globe } from 'lucide-react';
-import { type Locale, locales, localeConfig, getLocalizedPath } from '@/lib/i18n/config';
+import { type Locale, enabledLocales, localeConfig, getLocalizedPath } from '@/lib/i18n/config';
 import { saveLanguagePreference } from './LanguageSelector';
 
 export interface FooterProps {
@@ -145,6 +145,7 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
         </div>
 
         {/* Language Switcher */}
+        {enabledLocales.length > 1 && (
         <div className="py-6 border-t border-[hsl(var(--color-border))]">
           <div className="flex items-center gap-3 mb-4">
             <Globe className="h-4 w-4 text-[hsl(var(--color-muted-foreground))]" />
@@ -153,7 +154,7 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
             </span>
           </div>
           <div className="flex flex-wrap gap-2">
-            {locales.map((loc) => {
+            {enabledLocales.map((loc) => {
               const config = localeConfig[loc];
               const isActive = loc === locale;
               return (
@@ -175,6 +176,7 @@ export const Footer: React.FC<FooterProps> = ({ locale }) => {
             })}
           </div>
         </div>
+        )}
 
         {/* Copyright */}
         <div className="pt-8 border-t border-[hsl(var(--color-border))] flex flex-col md:flex-row items-center justify-between gap-4">

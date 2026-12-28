@@ -22,7 +22,7 @@
  * See ARABIC_FIX.md for details.
  */
 
-import { Inter, JetBrains_Mono, Noto_Sans_Arabic } from 'next/font/google';
+import { IBM_Plex_Mono, JetBrains_Mono, Noto_Sans_Arabic } from 'next/font/google';
 
 /**
  * Inter font - Primary sans-serif font
@@ -34,7 +34,8 @@ import { Inter, JetBrains_Mono, Noto_Sans_Arabic } from 'next/font/google';
  * - macOS: San Francisco/-apple-system (native Hebrew support)
  * - Linux: Arial, system fonts (Hebrew support)
  */
-export const inter = Inter({
+export const inter = IBM_Plex_Mono({
+  weight: ['400', '500', '700'],
   subsets: ['latin', 'latin-ext'],
   display: 'swap',
   variable: '--font-inter',

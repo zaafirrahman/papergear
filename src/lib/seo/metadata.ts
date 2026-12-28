@@ -7,7 +7,7 @@
 
 import type { Metadata } from 'next';
 import { siteConfig } from '@/config/site';
-import { type Locale, localeConfig, locales } from '@/lib/i18n/config';
+import { type Locale, localeConfig, enabledLocales } from '@/lib/i18n/config';
 import type { Tool, ToolContent } from '@/types/tool';
 import { getBasePath } from '@/lib/utils/path';
 
@@ -55,7 +55,7 @@ export function getAlternateUrls(path: string = ''): Record<string, string> {
   const alternates: Record<string, string> = {};
   const basePath = getBasePath().replace(/\/$/, '');
 
-  for (const locale of locales) {
+  for (const locale of enabledLocales) {
     alternates[locale] = `${siteConfig.url}${basePath}/${locale}${cleanPath}`;
   }
 

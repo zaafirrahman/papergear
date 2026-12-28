@@ -6,6 +6,7 @@ import { ArrowRight, Zap, Wrench, Lock, Sparkles, Edit, FileImage, FolderOpen, S
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { ToolGrid } from '@/components/tools/ToolGrid';
+import { TypedRoles } from '@/components/common/TypedRoles';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { getAllTools, getToolsByCategory, getPopularTools } from '@/config/tools';
@@ -108,10 +109,23 @@ export default function HomePageClient({ locale, localizedToolContent }: HomePag
                 </span>
               </div>
 
+              {/* Terminal boot sequence (decorative) */}
+              <div className="t-boot" aria-hidden="true">
+                <div className="t-boot-bar">
+                  <span>pdfcraft@local</span>
+                  <span>tty1</span>
+                </div>
+                <div className="t-boot-body">
+                  <p>$ pdfcraft --local --no-upload</p>
+                  <p>[<b> OK </b>] {allTools.length} tools loaded</p>
+                  <p>[<b> OK </b>] files stay on this device</p>
+                </div>
+              </div>
+
               {/* Hero Title */}
               <h1 id="hero-title" className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
                 <span className="text-[hsl(var(--color-foreground))]">{t('home.hero.title')} </span>
-                <span className="text-gradient block mt-1 pb-2">{t('home.hero.highlight')}</span>
+                <TypedRoles />
               </h1>
 
               {/* Hero Subtitle */}
@@ -283,7 +297,7 @@ export default function HomePageClient({ locale, localizedToolContent }: HomePag
         {/* Stats Section */}
         <section className="py-16" aria-label="Statistics">
           <div className="container mx-auto px-4">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-[hsl(var(--color-border))]">
+            <div className="grid grid-cols-3 gap-4 text-center divide-x divide-[hsl(var(--color-border))]">
               <div className="p-4">
                 <div className="text-3xl lg:text-4xl font-bold text-gradient mb-1">
                   {allTools.length}+
@@ -298,14 +312,6 @@ export default function HomePageClient({ locale, localizedToolContent }: HomePag
                 </div>
                 <div className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider">
                   {t('home.stats.freeToUse')}
-                </div>
-              </div>
-              <div className="p-4">
-                <div className="text-3xl lg:text-4xl font-bold text-gradient mb-1">
-                  9
-                </div>
-                <div className="text-xs font-medium text-[hsl(var(--color-muted-foreground))] uppercase tracking-wider">
-                  {t('home.stats.languages')}
                 </div>
               </div>
               <div className="p-4">

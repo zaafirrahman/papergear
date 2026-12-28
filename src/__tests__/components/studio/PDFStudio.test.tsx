@@ -44,6 +44,15 @@ vi.mock('@/lib/tauri-bridge', () => ({
 const originalCreateObjectURL = URL.createObjectURL;
 const originalRevokeObjectURL = URL.revokeObjectURL;
 
+// These tests render the Chinese UI; the published app only bundles English tool content.
+vi.mock('@/config/tool-content', async () => {
+  const { toolContentEn } = await import('@/config/tool-content/en');
+  const { toolContentZh } = await import('@/config/tool-content/zh');
+  return {
+    getToolContent: (locale: string, id: string) => (locale === 'zh' && toolContentZh[id]) || toolContentEn[id],
+  };
+});
+
 describe('PDFStudio Component', () => {
   beforeEach(() => {
     localStorage.clear();

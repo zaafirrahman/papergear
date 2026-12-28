@@ -24,7 +24,7 @@ import {
   validateSoftwareApplicationSchema,
   validateFAQPageSchema,
 } from '@/lib/seo/structured-data';
-import { locales, type Locale } from '@/lib/i18n/config';
+import { locales, enabledLocales, type Locale } from '@/lib/i18n/config';
 import { tools, getAllTools } from '@/config/tools';
 import type { Tool, ToolContent, FAQ } from '@/types/tool';
 
@@ -138,7 +138,7 @@ describe('SEO Property Tests', () => {
     it('metadata includes canonical URL and alternate language URLs', () => {
       fc.assert(
         fc.property(
-          fc.constantFrom(...locales),
+          fc.constantFrom(...enabledLocales),
           fc.constantFrom('/tools/merge-pdf', '/about', '/faq', ''),
           (locale, path) => {
             const metadata = generateBaseMetadata({
@@ -157,7 +157,7 @@ describe('SEO Property Tests', () => {
             const languages = metadata.alternates?.languages as Record<string, string>;
             
             // All locales should be present
-            for (const loc of locales) {
+            for (const loc of enabledLocales) {
               expect(languages[loc]).toBeTruthy();
               expect(languages[loc]).toContain(loc);
             }
@@ -366,7 +366,7 @@ describe('SEO Property Tests', () => {
       const alternates = getAlternateUrls(path);
       
       // All locales should be present
-      for (const locale of locales) {
+      for (const locale of enabledLocales) {
         expect(alternates[locale]).toBeTruthy();
         expect(alternates[locale]).toContain(locale);
         expect(alternates[locale]).toContain(path);

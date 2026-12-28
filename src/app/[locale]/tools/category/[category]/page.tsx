@@ -1,11 +1,11 @@
 import { setRequestLocale } from 'next-intl/server';
-import { locales, type Locale } from '@/lib/i18n/config';
+import { enabledLocales, type Locale } from '@/lib/i18n/config';
 import { TOOL_CATEGORIES, type ToolCategory } from '@/types/tool';
 import CategoryPageClient from './CategoryPageClient';
 import { notFound } from 'next/navigation';
 
 export function generateStaticParams() {
-    return locales.flatMap((locale) =>
+    return enabledLocales.flatMap((locale) =>
         TOOL_CATEGORIES.map((category) => ({
             locale,
             category,
