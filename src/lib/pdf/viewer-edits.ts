@@ -1,6 +1,6 @@
 import { addTextAppearances } from './text-annotation-appearance';
 
-/** The parts of the embedded PDF.js viewer that PDFCraft pages use. */
+/** The parts of the embedded PDF.js viewer that PaperGear pages use. */
 interface ViewerWindow {
   PDFViewerApplication?: {
     pdfDocument?: {

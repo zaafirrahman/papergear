@@ -2987,7 +2987,7 @@ export const toolContentSv: Record<string, ToolContent> = {
     faq: [
       { question: 'Är lackstämpeln bara en bild eller en riktig signatur?', answer: 'Både och. Verktyget skapar både en realistisk 3D-lackstämpel (visuellt lager) och en äkta, manipuleringssäker kryptografisk PKCS#7-signatur inuti PDF-filen (datalager).' },
       { question: 'Vad innebär certifikatbaserad kryptering?', answer: 'Det är kryptering utan delat lösenord. Du krypterar filen med mottagarens publika nyckel, och mottagarens PDF-läsare använder sedan den egna privata nyckeln för att låsa upp dokumentet.' },
-      { question: 'Kan jag anpassa sigillets utseende?', answer: 'Ja, du kan välja mellan flera sigilldesigner — som emblemet för PDFCraft eller ett klassiskt vapenmärke — och justera lackets radie och präglingsdjup i panelen.' },
+      { question: 'Kan jag anpassa sigillets utseende?', answer: 'Ja, du kan välja mellan flera sigilldesigner — som emblemet för PaperGear eller ett klassiskt vapenmärke — och justera lackets radie och präglingsdjup i panelen.' },
     ],
   },
 

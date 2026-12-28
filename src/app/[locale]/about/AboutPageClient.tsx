@@ -150,6 +150,19 @@ export default function AboutPageClient({ locale }: AboutPageClientProps) {
           </div>
         </section>
 
+        {/* Credits */}
+        <section className="py-12">
+          <div className="container mx-auto px-4 max-w-3xl text-center text-[hsl(var(--color-muted-foreground))]">
+            <h2 className="text-2xl font-bold text-[hsl(var(--color-foreground))] mb-4">Credits</h2>
+            <p>
+              PaperGear is a modified version of{' '}
+              <a href="https://github.com/PDFCraftTool/pdfcraft" target="_blank" rel="noopener noreferrer" className="underline text-[hsl(var(--color-primary))]">PDFCraft</a>
+              {' '}(changes since December 2026), licensed under AGPL-3.0. Source code of this version:{' '}
+              <a href="https://github.com/zaafirrahman/papergear" target="_blank" rel="noopener noreferrer" className="underline text-[hsl(var(--color-primary))]">GitHub</a>.
+            </p>
+          </div>
+        </section>
+
         {/* CTA Section */}
         <section className="py-16 bg-[hsl(var(--color-primary)/0.05)]">
           <div className="container mx-auto px-4">

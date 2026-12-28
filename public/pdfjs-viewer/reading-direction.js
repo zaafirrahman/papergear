@@ -1,4 +1,4 @@
-// PDFCraft reading order is independent of the interface/document language.
+// PaperGear reading order is independent of the interface/document language.
 (function () {
   const button = document.getElementById('spreadRtl');
   const viewer = document.getElementById('viewer');

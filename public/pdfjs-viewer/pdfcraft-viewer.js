@@ -1,4 +1,4 @@
-// PDFCraft additions to the PDF.js viewer, loaded by viewer.html.
+// PaperGear additions to the PDF.js viewer, loaded by viewer.html.
 (function () {
   const POINTS_PER_INCH = 72;
   const MIN_RESOLUTION = 150;

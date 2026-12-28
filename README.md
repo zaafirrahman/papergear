@@ -1,40 +1,18 @@
-# PDFCraft
+# PaperGear
 
 <div align="center">
-  <img src="public/images/logo.png" alt="PDFCraft Logo" width="120" height="120" />
-  <h1>Professional PDF Tools</h1>
-  <p>
-    <strong>Free, Private & Browser-Based</strong>
-  </p>
-  <p>
-    Merge, split, compress, convert, and edit PDF files online without uploading to servers.
-  </p>
+  <img src="public/images/logo.svg" alt="PaperGear Logo" width="120" height="120" />
+  <p><strong>Free, private, browser-based PDF tools</strong></p>
 </div>
 
-<div align="center">
-
-[![LibrePDF Desktop](https://img.shields.io/badge/Desktop_App-LibrePDF-2563eb?style=flat-square&logo=github)](https://github.com/PDFCraftTool/LibrePDF)
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fpdfcraft.devtoolcafe.com%2Fen%2F)](https://pdfcraft.devtoolcafe.com/en/)
-![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)
-![React](https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38bdf8?style=flat-square&logo=tailwindcss)
-
-</div>
-
-> [!TIP]
-> ### 🚀 Discover LibrePDF — Private Desktop PDF Suite
-> Looking for a cross-platform desktop application with zero network telemetry? Check out our sister project:  
-> **[PDFCraftTool/LibrePDF](https://github.com/PDFCraftTool/LibrePDF)**: Open-source, zero-telemetry desktop PDF suite with 53+ tools, direct in-place text editing, offline Ollama AI Copilot, and node-based DAG workflows. A private, subscription-free Acrobat & Stirling-PDF desktop alternative.
-> 
-> * 🔗 **Project Repository**: [https://github.com/PDFCraftTool/LibrePDF](https://github.com/PDFCraftTool/LibrePDF)
-> * ⚖️ **Open-Source License**: [Apache-2.0 License](https://github.com/PDFCraftTool/LibrePDF/blob/main/LICENSE)
+> Modified from **[PDFCraft](https://github.com/PDFCraftTool/pdfcraft)** (AGPL-3.0). Not affiliated with the PDFCraft team.
 
 ## 📖 About
 
-**PDFCraft** is a comprehensive suite of PDF tools designed for privacy and performance. Unlike many online converters, PDFCraft processes your files entirely within your browser using WebAssembly technology. Your documents **never** leave your device, ensuring maximum security for your sensitive data.
+**PaperGear** is a suite of PDF tools that processes files entirely in your browser using WebAssembly. Your documents never leave your device.
 
-This project is built with modern web technologies to provide a slick, app-like experience directly in the browser.
+- Repository: https://github.com/zaafirrahman/papergear
+- Original project: https://github.com/PDFCraftTool/pdfcraft
 
 ## ✨ Key Features
 
@@ -42,7 +20,7 @@ This project is built with modern web technologies to provide a slick, app-like 
 - **🚀 Fast & Responsive**: Powered by Next.js and WebAssembly for near-native performance.
 - **🛠️ Comprehensive Toolset**: Over 80+ tools to handle any PDF task.
 - **🎨 Modern UI**: Clean, accessible, and responsive design built with Tailwind CSS.
-- **🌐 Multi-language**: Supports English, Spanish, French, German, Portuguese, Japanese, Korean, and Chinese.
+- **🖥️ Terminal theme**: Dark and light terminal-style interface (English).
 
 ### Rotating PDFs
 
@@ -61,7 +39,7 @@ The PDFs to ZIP tool keeps every selected document, including files with the sam
 
 > ⚠️ **Early Development Notice**: This feature is currently in early development stage. You may encounter bugs or incomplete functionality. We appreciate your feedback and patience!
 
-PDFCraft includes a powerful **visual workflow editor** that allows you to chain multiple PDF operations together, creating automated processing pipelines.
+PaperGear includes a powerful **visual workflow editor** that allows you to chain multiple PDF operations together, creating automated processing pipelines.
 
 <div align="center">
   <img src="public/images/workflow-editor-screenshot.png" alt="Workflow Editor Screenshot" width="800" />
@@ -233,8 +211,8 @@ To run this project locally, follow these steps:
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/PDFCraftTool/pdfcraft.git
-    cd pdfcraft
+    git clone https://github.com/zaafirrahman/papergear.git
+    cd papergear
     ```
 
 2.  **Install dependencies**
@@ -260,30 +238,9 @@ To run this project locally, follow these steps:
 
 ### 🐳 Docker
 
-PDFCraft provides both pre-built Docker images and Docker Compose for flexible deployment options.
+PaperGear provides Docker Compose for flexible deployment options.
 
-#### Option 1: Use Pre-built Image (Recommended)
-
-The easiest way to run PDFCraft is using our pre-built image from GitHub Container Registry:
-
-```bash
-# Pull the latest image
-docker pull ghcr.io/pdfcrafttool/pdfcraft:latest
-
-# Run the container
-docker run -d -p 8080:80 --name pdfcraft ghcr.io/pdfcrafttool/pdfcraft:latest
-```
-
-Open [http://localhost:8080](http://localhost:8080) to access PDFCraft.
-
-**Available tags:**
-| Tag | Description |
-|-----|-------------|
-| `latest` | Latest stable release from main branch |
-| `v1.0.0` | Specific version (semantic versioning) |
-| `sha-abc1234` | Specific commit |
-
-#### Option 2: Build from Source with Docker Compose
+#### Build from Source with Docker Compose
 
 If you want to build from source or need to modify the code:
 
@@ -291,8 +248,8 @@ If you want to build from source or need to modify the code:
 
 ```bash
 # Clone the repository
-git clone https://github.com/PDFCraftTool/pdfcraft.git
-cd pdfcraft
+git clone https://github.com/zaafirrahman/papergear.git
+cd papergear
 
 # Development mode (with hot reload)
 docker compose --profile dev up
@@ -312,23 +269,23 @@ docker compose down
 
 #### 🌐 Subpath Deployment (basePath Support)
 
-PDFCraft supports deployment under a subpath (e.g., `https://your-domain.com/pdfcraft/`). To enable this, you must specify the base path during the build process.
+PaperGear supports deployment under a subpath (e.g., `https://your-domain.com/papergear/`). To enable this, you must specify the base path during the build process.
 
 **Using Docker Build:**
 ```bash
-docker build --build-arg BASE_PATH=/pdfcraft -t pdfcraft .
+docker build --build-arg BASE_PATH=/papergear -t papergear .
 ```
 
 **Using Docker Compose:**
 ```yaml
 services:
-  pdfcraft:
+  papergear:
     build:
       context: .
       args:
-        - BASE_PATH=/pdfcraft
+        - BASE_PATH=/papergear
     environment:
-      - BASE_PATH=/pdfcraft
+      - BASE_PATH=/papergear
 ```
 
 *Note: Since the app is statically exported, the `BASE_PATH` must be provided during the build stage.*
@@ -343,7 +300,7 @@ services:
 
 ## 🚀 Production Deployment Guide
 
-PDFCraft is configured for static export (`output: 'export'`), which means it can be deployed to any service that supports static website hosting without requiring a Node.js server.
+PaperGear is configured for static export (`output: 'export'`), which means it can be deployed to any service that supports static website hosting without requiring a Node.js server.
 
 > 📖 **For comprehensive deployment instructions, see [DEPLOYMENT.md](DEPLOYMENT.md)**
 
@@ -381,7 +338,7 @@ PDFCraft is configured for static export (`output: 'export'`), which means it ca
 
 ### Verify Deployment
 After deployment, please check the following features to ensure everything is working correctly:
-- Multi-language routing (e.g., `/en`, `/zh`)
+- English routes (e.g., `/en`)
 - Tool page loading
 - WebAssembly (PDF processing) functionality
 
@@ -397,9 +354,9 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 🤝 Acknowledgements
 
-PDFCraft stands on the shoulders of giants. We gratefully acknowledge [BentoPDF](https://github.com/alam00000/bentopdf) for their pioneering work in privacy-first, client-side PDF tools.
+PaperGear is a modified version of **[PDFCraft](https://github.com/PDFCraftTool/pdfcraft)** by the PDFCraft team. Changes since December 2026: new name and logo, terminal-style theme, English-only interface, updated links.
 
-Their project served as a significant inspiration and reference for our core logic. While PDFCraft has been re-engineered for the Next.js ecosystem and extends functionality with unique features like the *Workflow Editor*, we deeply respect the foundation laid by the BentoPDF team.
+PDFCraft in turn credits [BentoPDF](https://github.com/alam00000/bentopdf) for its pioneering work in client-side PDF tools.
 
 ## 📄 License
 
@@ -407,9 +364,6 @@ This project is licensed under the AGPL-3.0 License - see the [LICENSE](LICENSE)
 
 ---
 
-<div align="center">
-  Built with ❤️ by the PDFCraft Team
-</div>
 
 ### Organize several bookmarks
 

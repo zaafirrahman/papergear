@@ -48,7 +48,7 @@ This extension:
 
 ## Links
 
-- Website: [pdfcraft.devtoolcafe.com](https://pdfcraft.devtoolcafe.com)
+- Website: [papergear.pages.dev](https://papergear.pages.dev)
 - GitHub: [github.com/PDFCraftTool/pdfcraft](https://github.com/PDFCraftTool/pdfcraft)
 
 ## License

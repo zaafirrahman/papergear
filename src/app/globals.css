@@ -3,7 +3,7 @@
 /* dark: utilities follow the theme toggle, not the OS setting */
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* PDFCraft Design System - CSS Variables for Theming */
+/* PaperGear Design System - CSS Variables for Theming */
 :root {
   /* Primary Colors - Deep Blue/Indigo for trust and modern tech feel */
   --color-primary: 226 71% 55%; /* #3b82f6 - slightly more vibrant */

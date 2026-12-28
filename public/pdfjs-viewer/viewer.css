@@ -2652,7 +2652,7 @@
         display:block;
       }
 
-/* PDFCraft: "Scan" tab of the add-signature dialog (pdfcraft_signature_scanner.mjs) */
+/* PaperGear: "Scan" tab of the add-signature dialog (pdfcraft_signature_scanner.mjs) */
 
 #addSignatureScanContainer{
   display:none;
@@ -2914,7 +2914,7 @@
   }
 }
 
-/* PDFCraft end */
+/* PaperGear end */
 
 :is(:is(#addSignatureDialog .mainContainer) #addSignatureActionContainer) #addSignatureControls{
         display:flex;

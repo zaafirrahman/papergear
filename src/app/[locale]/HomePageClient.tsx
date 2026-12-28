@@ -112,11 +112,11 @@ export default function HomePageClient({ locale, localizedToolContent }: HomePag
               {/* Terminal boot sequence (decorative) */}
               <div className="t-boot" aria-hidden="true">
                 <div className="t-boot-bar">
-                  <span>pdfcraft@local</span>
+                  <span>papergear@local</span>
                   <span>tty1</span>
                 </div>
                 <div className="t-boot-body">
-                  <p>$ pdfcraft --local --no-upload</p>
+                  <p>$ papergear --local --no-upload</p>
                   <p>[<b> OK </b>] {allTools.length} tools loaded</p>
                   <p>[<b> OK </b>] files stay on this device</p>
                 </div>

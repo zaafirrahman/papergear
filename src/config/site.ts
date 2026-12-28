@@ -2,15 +2,14 @@
  * Site configuration
  */
 export const siteConfig = {
-  name: 'PDFCraft',
+  name: 'PaperGear',
   description: 'Professional PDF Tools - Free, Private & Browser-Based. Merge, split, compress, convert, and edit PDF files online without uploading to servers.',
-  url: 'https://pdfcraft.devtoolcafe.com',
+  url: 'https://papergear.pages.dev',
   ogImage: '/images/og-image.png',
   links: {
-    github: 'https://github.com/PDFCraftTool/pdfcraft',
-    twitter: 'https://twitter.com/pdfcraft',
+    github: 'https://github.com/zaafirrahman/papergear',
   },
-  creator: 'PDFCraft Team',
+  creator: 'PaperGear Team',
   keywords: [
     'PDF tools',
     'PDF editor',
@@ -25,9 +24,8 @@ export const siteConfig = {
   ],
   // SEO-related settings
   seo: {
-    titleTemplate: '%s | PDFCraft',
-    defaultTitle: 'PDFCraft - Professional PDF Tools',
-    twitterHandle: '@pdfcraft',
+    titleTemplate: '%s | PaperGear',
+    defaultTitle: 'PaperGear - Professional PDF Tools',
     locale: 'en_US',
   },
 };
